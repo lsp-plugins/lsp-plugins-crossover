@@ -3,7 +3,7 @@
 *******************************************************************************
 
 === 1.0.38 ===
-
+* Updated build scripts and dependencies.
 
 === 1.0.37 ===
 * Reduced memory consumption by the plugin (removed some unneeded buffers).
